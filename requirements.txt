@@ -5,3 +5,4 @@ python-docx
 reportlab
 requests
 python-dotenv
+sentence-transformers
